@@ -1,0 +1,21 @@
+Third-party attribution
+=======================
+
+This repository contains code derived from or adapted from prior open-source speech
+enhancement and image restoration projects, including references acknowledged in
+`README.md`.
+
+Known upstream projects referenced during development include:
+
+- MUSE-Speech-Enhancement
+- MP-SENet
+- MB-TaylorFormer
+- Restormer
+
+Before public redistribution, review the license terms of every upstream project
+whose code or substantial structure was reused, and keep all required copyright,
+license, and notice text.
+
+The original contributions in this repository are provided under the license in
+`LICENSE`, but that license does not waive obligations that may still apply to
+third-party material.
